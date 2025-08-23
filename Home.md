@@ -3,6 +3,7 @@
 ## Quick Links
 
 *   [Usage Guide](./usage)
-*   [Knowledge Base](./kb)
+*   [Installation Guide](./install)
+*   [Knowledge Base](./knowledgebase)
 *   [Development Guide](./development)
 *   [Release Guide](./release)
