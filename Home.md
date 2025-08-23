@@ -1,1 +1,8 @@
-Welcome to the evil-winrm-py wiki!
+# Documentation
+
+## Quick Links
+
+*   [Usage Guide](./usage)
+*   [Knowledge Base](./kb)
+*   [Development Guide](./development)
+*   [Release Guide](./release)
