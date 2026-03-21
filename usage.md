@@ -190,7 +190,7 @@ Menu:
 Note: Use absolute paths for upload/download for reliability.
 ```
 
-#### Show Running Services
+### Show Running Services
 
 You can list the running services (except system services) on the remote host using the `services` command. This will display a list of services that are currently running, which can be useful for post-exploitation tasks.
 
