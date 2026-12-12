@@ -117,6 +117,14 @@ If the target server has a custom WinRM URI, you can specify it using the `--uri
 evil-winrm-py -i <IP> -u <USERNAME> -p <PASSWORD> --uri <CUSTOM_URI>
 ```
 
+### Using a Custom User Agent
+
+The WinRM client identifies itself with the user agent `Microsoft WinRM Client` by default. You can override it with the `--ua` option, for example to blend in with expected traffic or to avoid fingerprinting on the user-agent string.
+
+```bash
+evil-winrm-py -i <IP> -u <USERNAME> -p <PASSWORD> --ua "Custom User Agent"
+```
+
 ### Using Custom Port
 
 If the target server is using a non-standard port for WinRM, you can specify the port using the `--port` option. The default port for WinRM over HTTP is 5985, and for HTTPS it is 5986.
@@ -340,6 +348,14 @@ If you want to disable colored output in the terminal, you can use the `--no-col
 
 ```bash
 evil-winrm-py -i <IP> -u <USERNAME> -p <PASSWORD> --no-colors
+```
+
+### Hiding the Banner
+
+If you want to suppress the startup banner (the ASCII logo, version, and project link), use the `--no-banner` option. This is useful for cleaner output when scripting or capturing logs.
+
+```bash
+evil-winrm-py -i <IP> -u <USERNAME> -p <PASSWORD> --no-banner
 ```
 
 ### Using No Password Prompt
