@@ -16,20 +16,20 @@ python3 -m pip install --upgrade twine
 __version__ = "X.Y.Z" # update this to the new version
 ```
 
-## Sceenshot
+## Screenshot
 
-Creating screenshots for the README using the [freeze](https://github.com/charmbracelet/freeze) tool.
+Creating screenshots for the README using the [pyclishot](https://github.com/adityatelange/pyclishot) tool.
 
 ```bash
-freeze --execute "evil-winrm-py -h" -o assets/terminal.png --padding 5 --border.radius 4 # --wrap 120
+pyclishot "evil-winrm-py -h" -o assets/terminal.png --no-topbar --no-background
 ```
 
 Update the screenshot tag in the README file.
 
 ```diff
 # File: evil_winrm_py/README.md
--![](https://raw.githubusercontent.com/adityatelange/evil-winrm-py/refs/tags/v1.4.0/assets/terminal.png)
-+![](https://raw.githubusercontent.com/adityatelange/evil-winrm-py/refs/tags/v1.4.1/assets/terminal.png)
+-![](https://raw.githubusercontent.com/adityatelange/evil-winrm-py/refs/tags/v1.4.0/assets/terminal.svg)
++![](https://raw.githubusercontent.com/adityatelange/evil-winrm-py/refs/tags/v1.4.1/assets/terminal.svg)
 ```
 
 ## Build
